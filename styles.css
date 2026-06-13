@@ -1,0 +1,174 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+  color:#333;
+}
+
+header{
+  background:linear-gradient(135deg,#2563eb,#06b6d4);
+  color:white;
+  text-align:center;
+  padding:50px 20px;
+}
+
+.logo{
+  width:120px;
+  height:120px;
+  margin:auto;
+  border-radius:50%;
+  background:white;
+  color:#2563eb;
+  font-size:55px;
+  font-weight:bold;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.logo span{
+  color:#06b6d4;
+}
+
+section{
+  padding:50px 10%;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:30px;
+  color:#2563eb;
+}
+
+.sobre-mi{
+  background:white;
+}
+
+.sobre-mi p{
+  text-align:center;
+  max-width:900px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.7;
+}
+
+.proyectos{
+  background:#eaf2ff;
+}
+
+.proyecto{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  margin-bottom:30px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.ficha ul{
+  margin:15px 0;
+  padding-left:20px;
+}
+
+.boton{
+  display:inline-block;
+  padding:12px 20px;
+  background:#2563eb;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  margin-top:10px;
+}
+
+.boton:hover{
+  background:#1d4ed8;
+}
+
+.reflexion{
+  margin-top:20px;
+}
+
+.agregar-proyecto{
+  border:3px dashed #2563eb;
+  padding:25px;
+  text-align:center;
+  border-radius:15px;
+  background:white;
+}
+
+.skills{
+  background:white;
+}
+
+.contenedor-skills{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.skill{
+  background:#2563eb;
+  color:white;
+  width:220px;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.skill:hover{
+  transform:translateY(-10px);
+}
+
+.skill i{
+  font-size:50px;
+  margin-bottom:15px;
+}
+
+.intereses{
+  background:#eaf2ff;
+}
+
+.contenedor-intereses{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.interes{
+  background:white;
+  width:220px;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.interes i{
+  font-size:50px;
+  color:#2563eb;
+  margin-bottom:15px;
+}
+
+footer{
+  background:#111827;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+.imagen-proyecto{
+  width:100%;
+  max-width:900px;
+  display:block;
+  margin:20px auto;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
